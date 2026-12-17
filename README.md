@@ -9,6 +9,7 @@ It then changes the values of the tiles by checking its neighbouring ones based 
 ## Basics
 
 0 - Empty Tile
+
 1 - Filled Tile
 
 ## Advanced
